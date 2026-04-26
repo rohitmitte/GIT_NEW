@@ -17,3 +17,6 @@ git commit -m"adding testing files"
 git status                                                                                                            
 git remote set-url origin https://(PAT)github.com/rohitmitte/GIT_DEV.git          
 git push origin master                                                                                                
+
+
+commited changes in github
